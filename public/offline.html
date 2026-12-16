@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#172554">
+  <title>Нет подключения — DevPulse</title>
+  <link rel="stylesheet" href="/styles.css">
+  <style>
+    .offline-card {
+      max-width: 600px;
+      margin: 90px auto;
+      padding: 45px 30px;
+      background: white;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 8px 30px rgba(15, 23, 42, 0.08);
+    }
+
+    .offline-icon {
+      font-size: 55px;
+    }
+
+    .offline-card h1 {
+      margin: 15px 0;
+      color: #172554;
+      font-size: 30px;
+    }
+
+    .offline-card p {
+      color: #64748b;
+    }
+
+    .offline-card .button {
+      display: inline-block;
+      margin-top: 20px;
+      text-decoration: none;
+    }
+  </style>
+</head>
+<body>
+  <header class="header">
+    <div class="container">
+      <h1>DevPulse</h1>
+      <p class="subtitle">Технический дайджест</p>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="offline-card">
+      <div class="offline-icon">📡</div>
+      <h1>Нет подключения к интернету</h1>
+      <p>Похоже, сейчас невозможно загрузить эту страницу.</p>
+      <p>Проверьте соединение и попробуйте ещё раз.</p>
+      <button class="button" onclick="window.location.reload()">
+        Повторить попытку
+      </button>
+      <br>
+      <a class="button secondary" href="/">На главную</a>
+    </section>
+  </main>
+</body>
+</html>

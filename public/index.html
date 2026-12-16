@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#172554">
+  <meta name="description" content="DevPulse — технические новости и советы для разработчиков">
+  <title>DevPulse — технический дайджест</title>
+  <link rel="manifest" href="/manifest.webmanifest">
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <header class="header">
+    <div class="container header-content">
+      <div>
+        <p class="eyebrow">ТЕХНОЛОГИИ И РАЗРАБОТКА</p>
+        <h1>DevPulse</h1>
+        <p class="subtitle">Твой ежедневный технический дайджест</p>
+      </div>
+      <div class="status">
+        <span id="network-indicator" class="status-dot"></span>
+        <span id="network-status">Проверка соединения...</span>
+      </div>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="toolbar">
+      <div>
+        <h2>Панель приложения</h2>
+        <p id="sw-status">Service Worker: проверка...</p>
+      </div>
+      <div class="toolbar-buttons">
+        <button id="install-button" class="button secondary" hidden>Установить приложение</button>
+        <button id="refresh-button" class="button">Обновить данные</button>
+      </div>
+    </section>
+
+    <section class="news-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">БУДЬ В КУРСЕ</p>
+          <h2>Последние новости</h2>
+        </div>
+        <span class="section-tag">Новости</span>
+      </div>
+      <div id="news-list" class="news-grid">
+        <p>Загрузка новостей...</p>
+      </div>
+      <p id="server-time" class="server-time">Время ответа сервера: —</p>
+    </section>
+
+    <section class="tips-section">
+      <div class="section-heading">
+        <div>
+          <p class="eyebrow">ПОЛЕЗНО ЗНАТЬ</p>
+          <h2>Советы разработчику</h2>
+        </div>
+        <span class="section-tag">Советы</span>
+      </div>
+      <div id="tips-list" class="tips-list">
+        <p>Загрузка советов...</p>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>DevPulse · PWA Caching Lab</p>
+    </div>
+  </footer>
+
+  <script src="/app.js"></script>
+</body>
+</html>
